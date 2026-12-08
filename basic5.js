@@ -4,15 +4,15 @@
 
 //strings
 let day = "tuesday";
-let subDay = day.slice(0,4);
+let subDay = day.slice(0,4); // (startIndex,endIndex)
 console.log(subDay);
 console.log(day[1]);
 
 let splitDay = day.split("s");
 console.log(splitDay); // splitted the string with a seperator
-console.log(splitDay[1].trim());
+console.log(splitDay[1].trim()); // trim removes leading and trailing spaces.
 
-//parseint converts string to number
+//parseInt converts string to number
 let date = "23";
 let nextDate = "27";
 let diff = parseInt(date) - parseInt(nextDate);
