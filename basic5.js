@@ -20,8 +20,19 @@ console.log(diff);
 let stringDiff = diff.toString(); // convert back the diff to string
 console.log(stringDiff);
 
-let newQuote = day + " is funday";
+let newQuote = day + " is funday"; //string concatination
 console.log(newQuote);
 newQuote.indexOf("day",5);
+console.log(newQuote.indexOf("day",5));
 
 // write a logic to get "day" word count in newQuote
+
+let count = 0
+let value =newQuote.indexOf("day") //0
+while(value!== -1)
+{
+    count++ //2
+    value =newQuote.indexOf("day",value+1)
+
+}
+console.log(count)
